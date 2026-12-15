@@ -1,0 +1,8 @@
+# Build output from NASM / SASM (can always be rebuilt from the .asm source)
+*.o
+*.obj
+*.exe
+
+# Windows system files
+Thumbs.db
+desktop.ini
